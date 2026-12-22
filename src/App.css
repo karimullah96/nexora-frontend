@@ -1,0 +1,1384 @@
+
+/* =================================
+   NEXORA LOGIN & REGISTER
+================================= */
+
+.login-page {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 45px 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.login-page h1 {
+  font-size: 30px;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.login-page > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.login-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-page input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #f1f5f9;
+  color: #172554;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.login-page input::placeholder {
+  color: #94a3b8;
+}
+
+.login-page input:hover {
+  border-color: #94a3b8;
+}
+
+.login-page input:focus {
+  background: white;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.login-page button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-page button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.login-page button:active {
+  transform: scale(0.98);
+}
+
+.login-page a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-page a:hover {
+  text-decoration: underline;
+}
+
+.login-logo {
+  color: #2563eb;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.login-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.forgot-password-link {
+  text-align: right;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Login Background */
+
+body:has(.login-page) {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  min-height: 100vh;
+}
+
+#root:has(.login-page) {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+/* Register Page */
+
+.login-page:has(input[name="name"]) {
+  max-width: 480px;
+  padding: 40px;
+}
+
+.login-page:has(input[name="name"]) form {
+  gap: 14px;
+}
+
+.login-page:has(input[name="name"]) h1 {
+  font-size: 29px;
+}
+
+/* =================================
+   NEXORA DASHBOARD
+================================= */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+/* =================================
+   NEXORA SIDEBAR
+================================= */
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  background: #172554;
+  padding: 30px 18px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 40px;
+  padding-left: 12px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+  background: #1e40af;
+  color: white;
+}
+
+.sidebar nav a.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+/* Main Content */
+
+.dashboard-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/* Topbar */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 75px;
+  padding: 15px 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-sizing: border-box;
+}
+
+.topbar h2 {
+  color: #172554;
+  font-size: 22px;
+  margin: 0;
+}
+
+.topbar-user {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.topbar-user span {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.topbar-avatar,
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.topbar-avatar {
+  display: block;
+  border: 2px solid #dbeafe;
+}
+
+.user-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Dashboard Welcome */
+
+.dashboard-welcome {
+  margin: 15px 0 25px;
+}
+
+.dashboard-welcome h1 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dashboard-welcome p {
+  color: #64748b;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Statistics Cards */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  min-width: 0;
+}
+
+.stat-icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.stat-card h2 {
+  color: #172554;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.stat-card span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.stat-card .email-value {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* Welcome Panel */
+
+.dashboard-welcome-card {
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 20px;
+}
+
+.dashboard-welcome-card h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.dashboard-welcome-card p {
+  color: #dbeafe;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Logout Button */
+
+.logout-button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    box-sizing: border-box;
+  }
+
+  .dashboard-content {
+    padding: 18px;
+  }
+
+  .topbar {
+    padding: 14px;
+    margin-bottom: 20px;
+  }
+
+  .topbar h2 {
+    font-size: 19px;
+  }
+
+  .topbar-user span {
+    font-size: 12px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 23px;
+  }
+
+  .login-page {
+    padding: 30px 22px;
+  }
+}
+
+/* =================================
+   NEXORA PROFILE PAGE
+================================= */
+
+.profile-heading {
+  margin: 10px 0 25px;
+}
+
+.profile-heading h1 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.profile-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  max-width: 900px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.profile-image,
+.profile-placeholder {
+  width: 100px;
+  height: 100px;
+  min-width: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #dbeafe;
+}
+
+.profile-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.profile-header-info h2 {
+  color: #172554;
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.profile-header-info p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.upload-button {
+  display: inline-block;
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-button:hover {
+  background: #dbeafe;
+}
+
+.profile-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 28px 0;
+}
+
+.profile-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.profile-section-heading h3 {
+  color: #172554;
+  font-size: 19px;
+}
+
+.profile-edit-button,
+.profile-save-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-edit-button:hover,
+.profile-save-button:hover {
+  background: #1d4ed8;
+}
+
+.profile-info-grid,
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.profile-info-item {
+  background: #f8fafc;
+  padding: 17px;
+  border-radius: 9px;
+  border: 1px solid #e2e8f0;
+  min-width: 0;
+}
+
+.profile-info-item span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.profile-info-item strong {
+  color: #172554;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.profile-form {
+  width: 100%;
+}
+
+.profile-form-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-form label {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+   color: #172554;
+}
+.profile-form input::placeholder {
+  color: #94a3b8;
+}
+
+.profile-form input:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+.profile-form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.profile-cancel-button {
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-cancel-button:hover {
+  background: #cbd5e1;
+}
+
+.profile-message {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  max-width: 900px;
+  font-size: 14px;
+}
+
+/* Mobile Profile */
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .profile-image,
+  .profile-placeholder {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+  }
+
+  .profile-placeholder {
+    font-size: 28px;
+  }
+
+  .profile-header-info h2 {
+    font-size: 18px;
+  }
+
+  .profile-info-grid,
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-section-heading {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+}
+ 
+/* =================================
+   NEXORA USERS MANAGEMENT
+================================= */
+
+.users-card {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  overflow-x: auto;
+}
+
+.users-card h2 {
+  color: #172554;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.users-card table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+  text-align: left;
+}
+
+.users-card th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.users-card td {
+  color: #334155;
+  font-size: 14px;
+  padding: 17px 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.users-card tbody tr:hover {
+  background: #f8fafc;
+}
+
+.users-card tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Mobile Users Table */
+
+@media (max-width: 600px) {
+  .users-card {
+    padding: 15px;
+  }
+
+  .users-card h2 {
+    font-size: 18px;
+  }
+}
+
+.users-search {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 15px;
+  margin-bottom: 22px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.users-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Delete User Button */
+
+.delete-user-button {
+  background: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 8px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-user-button:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.delete-user-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* USER DETAILS POPUP */
+.user-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.user-modal {
+  background: white;
+  width: 90%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.user-modal h2 {
+  color: #172554;
+  margin-bottom: 22px;
+}
+
+.user-modal p {
+  color: #475569;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+
+.user-modal button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.user-modal button:hover {
+  background: #1d4ed8;
+}
+/* USERS PAGINATION */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.pagination button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  color: #475569;
+  font-weight: 600;
+}
+
+/* RECENT USERS */
+.recent-users-card {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  overflow-x: auto;
+}
+
+.recent-users-card h2 {
+  color: #172554;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.recent-users-card table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+  text-align: left;
+}
+
+.recent-users-card th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 13px;
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.recent-users-card td {
+  color: #334155;
+  font-size: 14px;
+  padding: 15px 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.activity-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.activity-filters button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.activity-filters button:hover {
+  background: #2563eb;
+  color: white;
+}
+/* Notifications */
+
+.notification-bell {
+  position: relative;
+  border: none;
+  background: #eff6ff;
+  padding: 10px 13px;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.notification-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 6px;
+  border-radius: 50%;
+}
+
+.notification-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  margin: 15px 0;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.notification-card h3 {
+  margin: 0 0 8px;
+  color: #172554;
+}
+
+.notification-card p {
+  margin: 0 0 8px;
+  color: #475569;
+}
+
+.notification-card small {
+  color: #64748b;
+}
+
+.notification-card button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.notification-card button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .notification-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =================================
+   NEXORA USERS - PROFESSIONAL DESIGN
+================================= */
+
+.users-heading {
+  margin: 12px 0 25px;
+}
+
+.users-heading h1 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.users-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.users-card {
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+}
+
+.users-card h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.users-card table {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 850px;
+}
+
+.users-card th {
+  background: #f1f5f9;
+  color: #334155;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 11px;
+  padding: 17px 14px;
+}
+
+.users-card td {
+  padding: 17px 14px;
+  vertical-align: middle;
+}
+
+.users-card tbody tr {
+  transition: background 0.2s;
+}
+
+.users-card tbody tr:hover {
+  background: #f8fbff;
+}
+
+/* Role selector */
+
+.role-select {
+  min-width: 105px;
+  padding: 9px 30px 9px 12px;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+}
+
+.role-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.role-select:disabled {
+  background: #f1f5f9;
+  color: #64748b;
+  border-color: #e2e8f0;
+  cursor: not-allowed;
+}
+
+.role-cell small {
+  display: block;
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* Action buttons */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  min-width: 190px;
+}
+
+.user-action-button {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.user-edit-button {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.user-edit-button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.user-view-button {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.user-view-button:hover {
+  background: #0284c7;
+  color: white;
+}
+
+.user-save-button {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.user-save-button:hover {
+  background: #16a34a;
+  color: white;
+}
+
+.user-cancel-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.user-cancel-button:hover {
+  background: #cbd5e1;
+}
+
+.delete-user-button {
+  padding: 9px 12px;
+  font-size: 12px;
+  border-radius: 7px;
+}
+
+.user-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Inputs while editing */
+
+.users-card td input {
+  width: 100%;
+  min-width: 90px;
+  box-sizing: border-box;
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+}
+
+.users-card td input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .users-card {
+    padding: 17px;
+  }
+
+  .users-heading h1 {
+    font-size: 23px;
+  }
+
+  .user-actions {
+    min-width: 190px;
+  }
+}
+
+/* =================================
+   NEXORA - RESPONSIVE IMPROVEMENTS
+================================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+    padding: 25px 14px;
+  }
+
+  .dashboard-content {
+    padding: 22px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profile-card,
+  .users-card,
+  .recent-users-card {
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  /* Main layout */
+  .dashboard-layout {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  /* Mobile navigation */
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px 15px;
+  }
+
+  .sidebar h2 {
+    font-size: 22px;
+    margin: 0 0 16px;
+    padding-left: 5px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+  }
+
+  .sidebar nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  /* Main content */
+  .dashboard-content {
+    width: 100%;
+    min-width: 0;
+    padding: 15px;
+  }
+
+  /* Topbar */
+  .topbar {
+    min-height: 60px;
+    padding: 12px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .topbar h2 {
+    font-size: 17px;
+  }
+
+  .topbar-user {
+    gap: 8px;
+  }
+
+  .topbar-user span {
+    font-size: 12px;
+  }
+
+  .topbar-avatar,
+  .user-avatar {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+  }
+
+  /* Dashboard */
+  .dashboard-welcome h1 {
+    font-size: 23px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .dashboard-welcome-card {
+    padding: 20px;
+  }
+
+  /* Profile */
+  .profile-card {
+    padding: 18px;
+  }
+
+  .profile-info-grid,
+  .profile-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .profile-header {
+    flex-wrap: wrap;
+  }
+
+  .profile-section-heading {
+    align-items: flex-start;
+  }
+
+  .profile-form-buttons {
+    flex-wrap: wrap;
+  }
+
+  /* Users */
+  .users-card {
+    padding: 15px;
+    overflow-x: auto;
+  }
+
+  .users-card table {
+    min-width: 850px;
+  }
+
+  .user-actions {
+    min-width: 190px;
+  }
+
+  .users-search {
+    max-width: 100%;
+  }
+
+  .pagination {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* Notifications and activities */
+  .notification-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .activity-filters {
+    gap: 8px;
+  }
+
+  .activity-filters button {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  /* Login and registration */
+  .login-page {
+    width: 100%;
+    max-width: 430px;
+    padding: 28px 20px;
+  }
+}
+
+/* Prevent unwanted horizontal page scrolling */
+.dashboard-content,
+.dashboard-layout {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+}

@@ -1,0 +1,127 @@
+
+.settings-page {
+  padding: 30px;
+  max-width: 1100px;
+}
+
+.settings-heading {
+  margin-bottom: 30px;
+}
+
+.settings-heading h2 {
+  font-size: 28px;
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.settings-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.password-panel {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 650px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.password-panel h3 {
+  color: #172554;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.password-panel > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.password-field {
+  margin-bottom: 20px;
+}
+
+.password-field label {
+  display: block;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.password-field input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+.password-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.show-password-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 5px 0 22px;
+  color: #475569;
+  font-size: 13px;
+}
+
+.update-password-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.update-password-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.update-password-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.password-message {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.password-message.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.password-message.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 768px) {
+  .settings-page {
+    padding: 18px;
+  }
+
+  .password-panel {
+    padding: 20px;
+  }
+}
